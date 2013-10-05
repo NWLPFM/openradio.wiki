@@ -27,10 +27,3 @@ Lista de proveedores de Streaming de bajo costo:
 * Plan recomendado: [Up to 100](http://www.primcast.com/shoutcast) (US$24.99 mensual):
     * Calidad/Bitrate: 128kbps
     * Usuarios concurrentes/Listeners: 100
-
-### PrimCast
-* Protocolo: Shoutcast
-* Ubicación: USA
-* Plan recomendado: [Up to 100](http://www.primcast.com/shoutcast) (US$24.99 mensual):
-    * Calidad/Bitrate: 128kbps
-    * Usuarios concurrentes/Listeners: 100
