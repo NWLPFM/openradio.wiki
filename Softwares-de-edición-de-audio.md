@@ -1,7 +1,7 @@
 A continuación lista de softwares de pago y open-source para la edición de audio de una pista y/o multi-pista:
 
 ### Adobe Audition
-* Licencia: Pagado
+* Licencia: Comercial
 * Plataformas: Windows, Mac
 * Features:
     * Multi-track
@@ -10,7 +10,7 @@ A continuación lista de softwares de pago y open-source para la edición de aud
     * Link: [http://www.adobe.com/products/audition.html](http://www.adobe.com/products/audition.html)
 
 ### Sony Sound Forge
-* Licencia: Pagado
+* Licencia: Comercial
 * Plataformas: Windows, Mac
 * Features:
     * Single-track
