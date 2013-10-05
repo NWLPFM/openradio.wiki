@@ -1,4 +1,4 @@
-En internet, la mayor inversión para una radio está ligada al Streaming y no al Web Hosting. Comúnmente se tiende a relacionar de manera instrínseca el Web Hosting con la transmisión de audio a tiempo real (Streaming) como un elemento de suma relevancia para la puesta en marcha de una radio online, por el contrario, no es necesario desembolsar mucho dinero en un plan de Web Hosting para el funcionamiento de un sitio web + correo electrónico.
+En internet, la mayor inversión para una radio está ligada al Streaming y no al Web Hosting. Comúnmente se tiende a relacionar de manera intrínseca el Web Hosting con la transmisión de audio a tiempo real (Streaming) como un elemento de suma relevancia para la puesta en marcha de una radio online, por el contrario, no es necesario desembolsar mucho dinero en un plan de Web Hosting para el funcionamiento de un sitio web + correo electrónico.
 
 Para evitar **incurrir en gastos innecesarios** al comprar un plan de Hosting que está por sobre tus necesidades, estos son los **requerimientos mínimos** para el funcionamiento del sitio web de tu radio + correos electrónicos:
 
@@ -8,7 +8,7 @@ Para evitar **incurrir en gastos innecesarios** al comprar un plan de Hosting qu
 * Cuentas de Correo/Email Accounts: 5
 * Acceso FTP
 
-Esta es una lista con proveedores nacionales e internacionales de Web Hosting y el plan/paquete más económico recomendado para comenzar el funcionamiento del sitio web de tu radio.
+Esta es una lista con proveedores nacionales (Chile) e internacionales de Web Hosting y el plan/paquete más económico recomendado para comenzar el funcionamiento del sitio web de tu radio.
 
 ### DreamHost
 * Ubicación: California, USA
