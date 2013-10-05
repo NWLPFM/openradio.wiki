@@ -16,96 +16,27 @@ No podemos controlar por qué medio nuestros lectores/usuarios consumen nuestro 
 
 Con todo lo anterior en mente, a continuación listamos componentes y herramientas útiles para reportear con tu teléfono móvil.
 
-
 ### Kit esencial para reporte móvil
-
 * Teléfono inteligente o smartphone 
 * Audífonos que funcionen con tu móvil
 * Cargador de teléfono móvil
 * Cables necesarios para conectar tu teléfono móvil a tu computador
 * Computador portátil 
 * Plan de datos
+* Asegurarte que el navegador de tu teléfono y cuenta de email están funcionando 
 
 Opcionales: 
 * Batería extra ojalá de carga vía usb (los modelos de teléfono cambian y tu batería puede quedar obsoleta) 
-* Hotspot WIFI portable (ejemplo MiFi)
+* Hotspot WIFI portable o router inalámbrico portable (ejemplo MiFi, Dlink al que se le pone unchip, otros)
 * Trípode para teléfono móvil
 
-Features:
-    * Multi-track
-
-
-### Adobe Audition
-* Licencia: Pagado
-* Plataformas: Windows, Mac
+### Evernote (Texto, notas de campo, capturas)  
+* Gratuito: Evernote 
+* Plataformas: 
 * Features:
-    * Multi-track
-    * Permite Plugins VST para efectos como Reverb, Delay, Vocoder, etc.
-    * Permite importar/exportar audio en formato WAV, OGG y MP3 de manera nativa, sin necesidad de instalar codecs.
-    * Link: [http://www.adobe.com/products/audition.html](http://www.adobe.com/products/audition.html)
+  * A
+  * B.
+  * C.
+* Link: 
 
-
-En vivo
--Texto
--Imagen
-foto 
--Audio
--Video
-
-Grabado
--Texto
--Imagen
--Audio
-PCMRecorder
-https://itunes.apple.com/us/app/pcmrecorder/id481055155?mt=8 
--Video
-Twitcasting Live 
-Bambooser
-http://www.journalism.co.uk/mobile-phone-reporting-journalism/s316/ 
-
-materiales 
-camera, video and audio functions/settings in mobile phones
-essential kit for reporting with a mobile phone
-social media apps and blogs suited to mobile reporting
-free and low cost mobile phone apps for producing content
-practical field reporting exercises and workflows
-tips and tricks of using a mobile phone for reporting
-You will leave understanding:
-how to set up your mobile phone for field reporting
-how to plan and produce multimedia content with a mobile phone
-how to include mobile phone content in your social media streams and reporting workflow
-Apps para reporteo de móviles
-Cómo hacer streaming en vivo de video desde un móvil
-
-Herramientas y aplicaciones para reporteo móvil
-
-Primero asegurarse que el navegador de tu teléfono y cuenta de email están funcionando
-
-Depending on what phone you have these applications are likely to include:
-Audioboo
-Bambuser
-Qik
-Twitvid
-Opera mobile
-Posterous
-Flickr
-Twitter
-Gowalla
-Skype
-reporteo móvil: Evernote, Cover it Live, Soundcloud, Tascam, Fire2, Camera+, WeVideo, Splice, Vyclone, 360Verse, Ustream, Accessories (batería externa via USB).
-
-
-ra evitar **incurrir en gastos innecesarios** al comprar un plan de Hosting que está por sobre tus necesidades, estos son los **requerimientos mínimos** para el funcionamiento del sitio web de tu radio + correos electrónicos:
-
-* Almacenamiento/Storage: 500 MB
-* Transferencia/Bandwith: 3000 GB
-* Bases de Datos/Databases: 1
-* Cuentas de Correo/Email Accounts: 5
-* Acceso FTP
-
-Esta es una lista con proveedores nacionales (Chile) e internacionales de Web Hosting y el plan/paquete más económico recomendado para comenzar el funcionamiento del sitio web de tu radio.
-
-### DreamHost
-* Ubicación: California, USA
-* Soporte 24/7: Sí
-* Plan recomendado: [Shared](http://www.dreamhost.com/web-hosting/) (US$8.95 mensual)
+###Continuará...
