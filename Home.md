@@ -4,5 +4,5 @@ El propósito de esta hackatón es documentar las herramientas y procesos necesa
 
 ### Índice
 * Edición y Automatización
-* * Larala
+* * Hola
 * Web Hosting y Audio Streaming
