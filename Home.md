@@ -11,7 +11,7 @@ OpenRadio es un toolkit de cómo crear una radio online y offline usando softwar
    * Buenas prácticas en la automatización
 * Web Hosting y Audio Streaming
    * [Proveedores de Web Hosting](https://github.com/radioton/openradio/wiki/Proveedores-de-Web-Hosting)
-   * Proveedores de Streaming
+   * [Proveedores de Streaming](https://github.com/radioton/openradio/wiki/Proveedores-de-Streaming)
 * Contenido y Reporteo
    * Herramientas para reporteo móvil
    * Herramientas de publicación de audio y video
