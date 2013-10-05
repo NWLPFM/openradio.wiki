@@ -5,7 +5,7 @@ OpenRadio es un toolkit de cómo crear una radio online y offline usando softwar
 
 ### Índice
 * Edición y Automatización
-   * Softwares de edición de audio
+   * [Softwares de edición de audio](http://github.com/radioton/openradio/wiki/Softwares-de-edici%C3%B3n-de-audio)
    * Buenas prácticas editando y exportando audio
    * Softwares de automatización
    * Buenas prácticas en la automatización
