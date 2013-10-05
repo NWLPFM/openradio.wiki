@@ -1,6 +1,7 @@
-## Bienvenidos a OpenRadio, la caja de herramientas de tecnología lo-fi para que armes tu radio
+## Bienvenidos a OpenRadio
+###la caja de herramientas de tecnología lo-fi para que armes tu radio
 
-OpenRadio es un toolkit abierto de cómo crear una radio online y offline usando software de código abierto, herramientas y tecnologías de bajo costo. Este es un proyecto en desarrollo de la Radiotón de Hacks/Hackers Chile, donde estamos documentando las herramientas y procesos necesarios para la implementación de las distintas áreas de funcionamiento de una radio.
+OpenRadio es un toolkit de cómo crear una radio online y offline usando software de código abierto y tecnologías de bajo costo. Este es un proyecto en desarrollo de la Radiotón de Hacks/Hackers Chile, donde estamos documentando las herramientas y procesos necesarios para la implementación de las distintas áreas de funcionamiento de una radio.
 
 ### Índice
 * Edición y Automatización
