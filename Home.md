@@ -15,9 +15,12 @@ OpenRadio es un toolkit de cómo crear una radio online y offline usando softwar
 * Contenido y Reporteo
    * [Herramientas para reporteo móvil](https://github.com/radioton/openradio/wiki/Herramientas-para-reporteo-m%C3%B3vil)
    * Herramientas de publicación de audio y video
+* Protocolos de transmisión / Cómo transmitir cualquier fuente de audio a internet vía Streaming
 * Raspberry Pi como servidor de Streaming, usando IceCast
    * Requerimientos / Materiales
    * Instalación y configuración
-* DIY: Transmisor FM de corto alcance
+* DIY: Transmisor FM de corto alcance con automatizador SAM
    * Requerimientos / Materiales
    * Instalación y configuración
+* Web
+   * Player de audio (Señal online Streaming)
