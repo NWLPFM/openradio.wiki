@@ -1,6 +1,6 @@
-## Bienvenidos a Radiotón, hackeando la radio con tecnologías
+## Bienvenidos a OpenRadio, la caja de herramientas de tecnología lo-fi para que armes tu radio
 
-El propósito de esta hackatón es documentar las herramientas y procesos necesarios para la implementación de las distinas áreas de funcionamiento de una radio.
+OpenRadio es un toolkit abierto de cómo crear una radio online y offline usando software de código abierto, herramientas y tecnologías de bajo costo. Este es un proyecto en desarrollo de la Radiotón de Hacks/Hackers Chile, donde estamos documentando las herramientas y procesos necesarios para la implementación de las distintas áreas de funcionamiento de una radio.
 
 ### Índice
 * Edición y Automatización
