@@ -11,13 +11,14 @@ A continuación, una lista de los automatizadores radiales de bajo costo que exi
     * Encoder/Upstream integrado, funciona para Shoutcast v1 y v2, IceCast y Windows Media, en formato AAC, aacPlus, MP3, MPRPro y Ogg.
     * Librería de audio basada en carpetas y metadata.
     * Reproduce la hora y temperatura mediante [PAL](http://support.spacialaudio.com/wiki/PAL_Scripts) scripts para SAM. Ver más en : [http://support.spacialaudio.com/wiki/UPDATED:12/07/03_19:00_Saytime._After_xx_tracks_play.](http://support.spacialaudio.com/wiki/UPDATED:12/07/03_19:00_Saytime._After_xx_tracks_play.)
-    * Multri-track. Incluye Deck A y B + 2 Deck auxiliares
+    * Multi-track. Incluye Deck A y B + 2 Deck auxiliares
     * Push-to-talk, para intervenciones al aire.
     * Compresor de audio incluído
     * Estadísticas/Métricas a tiempo real de Streaming.
     * Cola de reproducción/Queue.
     * Incluye una interfaz web en PHP/MySQL que permite pedir canciones. El usuario pide una canción y llega a la cola de reproducción.
 * Link: [http://spacial.com/sam-broadcaster](http://spacial.com/sam-broadcaster)
+* Presentación de ventanas: [https://plus.google.com/photos/106366162753314997924/albums/5628468825516707169?banner=pwa](https://plus.google.com/photos/106366162753314997924/albums/5628468825516707169?banner=pwa)
 
 ### Zara Radio
 * Plataforma: Windows
