@@ -3,6 +3,8 @@
 
 OpenRadio es un toolkit de cómo crear una radio online y offline usando software de código abierto y tecnologías de bajo costo. Este es un proyecto en desarrollo de la Radiotón de Hacks/Hackers Chile, donde estamos documentando las herramientas y procesos necesarios para la implementación de las distintas áreas de funcionamiento de una radio.
 
+Si deseas colaborar o sugerir herramientas por favor abre un [Issue](https://github.com/radioton/openradio/issues) 
+
 ### Índice
 * Edición y Automatización
    * [Softwares de edición de audio](http://github.com/radioton/openradio/wiki/Softwares-de-edici%C3%B3n-de-audio)
