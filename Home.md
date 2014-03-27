@@ -19,12 +19,12 @@ If you wish to help or suggest tools please open a [ Issue] ( https://github.com
    * [ Mobile reporting tools ] ( https://github.com/NWLPFM/openradio/wiki/Mobile-reporting-tools )  
 * Publishing Tools   
 * Audio and video  
-* Transmission protocols / How to transmit any audio source via Internet Streaming
-* Raspberry Pi as streaming server using IceCast
-   * Requirements / Materials
-   * Installation and configuration
-* DIY : FM Transmitter with automator short-range SAM
-   * Requirements / Materials
-   * Installation and configuration
-* Web
-   * Audio Player (Signal Streaming online )
+* Transmission protocols / How to transmit any audio source via Internet Streaming  
+* Raspberry Pi as streaming server using IceCast  
+   * Requirements / Materials  
+   * Installation and configuration  
+* DIY : FM Transmitter with automator short-range SAM  
+   * Requirements / Materials  
+   * Installation and configuration  
+* Web  
+   * Audio Player (Signal Streaming online )  
