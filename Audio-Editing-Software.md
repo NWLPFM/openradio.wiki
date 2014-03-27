@@ -23,6 +23,6 @@ The following list of software for payment and open-source audio editing a track
 * Platforms: Windows , Mac , Linux  
 * Features: 
     * Multi-track  
-    * Allows plugins VST / LADSPA / Audio Unit for effects like Reverb , Delay, Vocoder , etc, but brings added : Echo, Reverb, Wahwah , Reverse, Phaser , etc.
-    * Allows import / export audio in WAV, AIFF and FLAC format natively . To import / export in MP3 format , it is required to install the LAME Encoder codec Lib: [http://manual.audacityteam.org/o/man/faq_installation_and_plug_ins.html#lame](http://manual.audacityteam.org/o/man/faq_installation_and_plug_ins.html#lame) 
-    * Link: [ http://audacity.sourceforge.net/ ] ( http://audacity.sourceforge.net/ )  
+    * Allows plugins VST / LADSPA / Audio Unit for effects like Reverb , Delay, Vocoder , etc, but brings added : Echo, Reverb, Wahwah , Reverse, Phaser , etc.  
+    * Allows import / export audio in WAV, AIFF and FLAC format natively. To import / export in MP3 format , it is required to install the LAME Encoder codec Lib:   [http://manual.audacityteam.org/o/man/faq_installation_and_plug_ins.html#lame](http://manual.audacityteam.org/o/man/faq_installation_and_plug_ins.html#lame)   
+    * Link: [ http://audacity.sourceforge.net/ ] ( http://audacity.sourceforge.net/ )    
