@@ -1,28 +1,30 @@
-## Bienvenidos a OpenRadio
-###La Caja de Herramientas de tecnología lo-fi para que armes tu Radio
+# # Welcome to OpenRadio
+# # # The Toolbox of lo-fi technology for your own radio
 
-OpenRadio es un toolkit de cómo crear una radio online y offline usando software de código abierto y tecnologías de bajo costo. Este es un proyecto en desarrollo de la Radiotón de Hacks/Hackers Chile, donde estamos documentando las herramientas y procesos necesarios para la implementación de las distintas áreas de funcionamiento de una radio.
+OpenRadio is a toolkit for creating an online and offline radio using open source software and low-cost technologies. This is an ongoing project of the NW LPFM Community (originally forked from Radiothon of Hacks / Hackers Chile). We are documenting the tools and processes necessary for the implementation of the different areas of running a radio.
 
-Si deseas colaborar o sugerir herramientas por favor abre un [Issue](https://github.com/radioton/openradio/issues) 
+If you wish to help or suggest tools please open a [ Issue] ( https://github.com/nwlpfm/openradio/issues )
 
-### Índice
-* Edición y Automatización
-   * [Softwares de edición de audio](http://github.com/radioton/openradio/wiki/Softwares-de-edici%C3%B3n-de-audio)
-   * Buenas prácticas editando y exportando audio
-   * [Softwares de automatización](https://github.com/radioton/openradio/wiki/Softwares-de-automatizaci%C3%B3n)
-   * Buenas prácticas en la automatización
-* Web Hosting y Audio Streaming
-   * [Proveedores de Web Hosting](https://github.com/radioton/openradio/wiki/Proveedores-de-Web-Hosting)
-   * [Proveedores de Streaming](https://github.com/radioton/openradio/wiki/Proveedores-de-Streaming)
-* Contenido y Reporteo
-   * [Herramientas para reporteo móvil](https://github.com/radioton/openradio/wiki/Herramientas-para-reporteo-m%C3%B3vil)
-   * Herramientas de publicación de audio y video
-* Protocolos de transmisión / Cómo transmitir cualquier fuente de audio a internet vía Streaming
-* Raspberry Pi como servidor de Streaming, usando IceCast
-   * Requerimientos / Materiales
-   * Instalación y configuración
-* DIY: Transmisor FM de corto alcance con automatizador SAM
-   * Requerimientos / Materiales
-   * Instalación y configuración
+# # # Index
+* Edit and Automation
+   * [ Audio Editing Software] ( http://github.com/nwlpfm/openradio/wiki/Softwares-de-edici % C3 % B3n -de- audio)
+   * Best Practices - editing and exporting audio
+   * [ Software Automation ] ( https://github.com/nwlpfm/openradio/wiki/Softwares-de-automatizaci % C3 % B3n )
+   * Best practices in automating
+
+* Web Hosting and Streaming Audio
+   * [ Web Hosting ] ( https://github.com/nwlpfm/openradio/wiki/Proveedores-de-Web-Hosting )
+   * [ Streaming] ( https://github.com/nwlpfm/openradio/wiki/Proveedores-de-Streaming )
+* Content and Reporting
+   * [ Mobile reporting tools ] ( https://github.com/nwlpfm/openradio/wiki/Herramientas-para-reporteo-m % C3 % B3vil )
+* Publishing Tools 
+* Audio and video
+* Transmission protocols / How to transmit any audio source via Internet Streaming
+* Raspberry Pi as streaming server using IceCast
+   * Requirements / Materials
+   * Installation and configuration
+* DIY : FM Transmitter with automator short-range SAM
+   * Requirements / Materials
+   * Installation and configuration
 * Web
-   * Player de audio (Señal online Streaming)
+   * Audio Player (Signal Streaming online )
