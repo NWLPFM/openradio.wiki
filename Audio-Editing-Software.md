@@ -14,7 +14,7 @@ The following list of software for payment and open-source audio editing a track
 * Platforms: Windows , Mac  
 * Features:  
     * Single -track  
-    * Allows VST Plugins for effects like Reverb , Delay, Vocoder , etc. 
+    * Allows VST Plugins for effects like Reverb , Delay, Vocoder , etc.   
     * Allows import / export audio in WAV, MP3 and OGG format natively, without installing codecs.  
     * Link: [ http://www.sonycreativesoftware.com/audiostudio ] ( http://www.sonycreativesoftware.com/audiostudio )  
 
