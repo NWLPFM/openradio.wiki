@@ -10,7 +10,7 @@ If you wish to help or suggest tools please open a [ Issue] ( https://github.com
 * Edit and Automation  
    * [ Audio Editing Software](https://github.com/NWLPFM/openradio/wiki/_preview)   
    * Best Practices - editing and exporting audio  
-   * [ Software Automation ] ( https://github.com/nwlpfm/openradio/wiki/Softwares-de-automatizaci % C3 % B3n )  
+   * [ Software Automation ] ( https://github.com/NWLPFM/openradio/wiki/Software-Automation)  
    * Best practices in automating  
 * Web Hosting and Streaming Audio  
    * [ Web Hosting ] ( https://github.com/nwlpfm/openradio/wiki/Proveedores-de-Web-Hosting )  
