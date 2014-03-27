@@ -8,7 +8,7 @@ If you wish to help or suggest tools please open a [ Issue] ( https://github.com
 
 # Index  
 * Edit and Automation  
-   * [ Audio Editing Software] ( http://github.com/nwlpfm/openradio/wiki/Softwares-de-edici % C3 % B3n -de- audio)  
+   * [ Audio Editing Software]  
    * Best Practices - editing and exporting audio  
    * [ Software Automation ] ( https://github.com/nwlpfm/openradio/wiki/Softwares-de-automatizaci % C3 % B3n )  
    * Best practices in automating  
