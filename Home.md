@@ -16,7 +16,7 @@ If you wish to help or suggest tools please open a [ Issue] ( https://github.com
    * [ Web Hosting ] ( https://github.com/nwlpfm/openradio/wiki/Proveedores-de-Web-Hosting )  
    * [ Streaming] ( https://github.com/NWLPFM/openradio/wiki/Streaming )  
 * Content and Reporting  
-   * [ Mobile reporting tools ] ( https://github.com/nwlpfm/openradio/wiki/Herramientas-para-reporteo-m % C3 % B3vil )  
+   * [ Mobile reporting tools ] ( https://github.com/NWLPFM/openradio/wiki/Mobile-reporting-tools )  
 * Publishing Tools   
 * Audio and video  
 * Transmission protocols / How to transmit any audio source via Internet Streaming
