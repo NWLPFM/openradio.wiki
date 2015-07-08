@@ -27,3 +27,27 @@ List of suppliers of low cost Streaming :
 * Plan recommended : [Up to 100 ] ( http://www.primcast.com/shoutcast ) ( U.S. $ 24.99 per month ) :  
     * Quality / Bitrate : 128kbps  
     * Concurrent Users / Listeners : 100  
+
+# Rivendell
+
+# Airtime
+
+# butt (broadcast using this tool)
+
+# Nicecast
+
+# MPD
+
+# DarkIce
+
+http://darkice.org/
+
+## DarkSnow
+
+http://darksnow.radiolivre.org/index.en.html
+
+# StreamMachine
+
+https://github.com/StreamMachine/StreamMachine
+
+

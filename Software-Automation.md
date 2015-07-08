@@ -20,7 +20,7 @@ Below is a list of radio Automation inexpensive on the market, based on a survey
 * Link: [ http://spacial.com/sam-broadcaster ] ( http://spacial.com/sam-broadcaster )
 * Presentation of windows: [https://plus.google.com/photos/106366162753314997924/albums/5628468825516707169?banner=pwa](https://plus.google.com/photos/106366162753314997924/albums/5628468825516707169?banner=pwa)
 
-# # Zara Radio  
+# Zara Radio  
 * Platform: Windows  
 * License: Free  
 * Features:  
@@ -34,3 +34,13 @@ Below is a list of radio Automation inexpensive on the market, based on a survey
     * Does not include audio compressor.  
     * Play queue / Queue.  
 * Link: [ http://www.zarastudio.es/es/index.php ] ( http://www.zarastudio.es/es/index.php )  
+
+# Rivendell
+
+# Airtime
+
+# IDJC (http://idjc.sourceforge.net/index.html)
+
+# ARAS (http://aras.sourceforge.net/)
+
+
